@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Simulator Pemkot Surakarta</title>
-<meta name="claude:search" content="Game simulasi pemerintahan Kota Surakarta di peta 3D dengan Balaikota dan 54 kelurahan. Pemain menjadi staf, kepala seksi kelurahan, lurah, camat, kepala dinas, Sekda, atau Wali Kota. Tangani aduan warga, ajukan angka kredit, bagi tugas bawahan, sidak, rapat, rembuk warga, demo, mutasi, dan APBD bersama DPRD. Bisa memakai foto profil sendiri. Sejenis city management dan career simulator.">
+<meta name="claude:search" content="Game simulasi pemerintahan Kota Surakarta di peta 3D dengan Balaikota dan 54 kelurahan. Pemain menjadi staf, kepala seksi kelurahan, lurah, camat, kepala dinas, Sekda, atau Wali Kota. Tangani aduan warga, ajukan angka kredit, bagi tugas bawahan, sidak, rapat, rembuk warga, demo, mutasi, dan APBD bersama DPRD. Bisa memakai foto profil sendiri. Ada musik latar dan efek suara. Sejenis city management dan career simulator.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
 <link rel="stylesheet" href="gaya.css">
@@ -9,7 +9,7 @@
 </head><body>
 <header id="hud" hidden></header>
 <main>
- <section id="peta" aria-label="Peta 3D Kota Surakarta"><div id="alat" hidden><button data-a="kota">Kota</button><button data-a="balai">Balaikota</button><button data-a="rumah" id="rumah" hidden>Kelurahan</button><button data-a="luas" id="luas">Perbesar</button></div></section>
+ <section id="peta" aria-label="Peta 3D Kota Surakarta"><div id="alat" hidden><button data-a="kota">Kota</button><button data-a="balai">Balaikota</button><button data-a="rumah" id="rumah" hidden>Kelurahan</button><button data-a="luas" id="luas">Perbesar</button></div><span id="srp"></span></section>
  <section id="panel" hidden><nav id="tab" aria-label="Menu permainan"></nav><div id="isi" tabindex="-1"></div></section>
 </main>
 <section id="awal">
@@ -18,6 +18,7 @@
 </section>
 <dialog id="dlg"></dialog>
 <div id="kabar" role="status"></div>
+<script src="suara.js"></script>
 <script src="gambar.js"></script>
 <script src="data.js"></script>
 <script src="kelurahan.js"></script>
