@@ -347,7 +347,8 @@ const LEMBAGA = [
  {id: 'kokarda', n: 'Koperasi Kokarda', w: '#b4371f', ket: 'Koperasi pegawai. Plafon kecil, persyaratan ringan, sisa usaha kembali ke anggota.', maks: 300, jasa: .8, tenor: [5, 10, 20], nilai: 45},
  {id: 'solo', n: 'Bank Solo', w: '#0f6a50', ket: 'Bank milik Pemkot. Plafon menengah dan prosesnya dekat.', maks: 1000, jasa: 1, tenor: [10, 20, 36], nilai: 55},
  {id: 'jateng', n: 'Bank Jateng', w: '#1f63b5', ket: 'Bank daerah penyalur gaji. Plafon besar, SK pegawai dijadikan jaminan.', maks: 3000, jasa: .7, tenor: [20, 36, 60], nilai: 60}];
-const GAJI = [29, 30, 32, 33, 37, 39, 41, 43, 46, 48, 50, 52, 55], TUNJ = [18, 28, 40, 65, 130, 220];
+// Penghasilan pegawai yang mengusulkan pinjaman; penghasilan pemain dihitung di gaji.js
+const GAJI = [25, 26, 28, 29, 32, 34, 36, 38, 40, 42, 44, 46, 49], TUNJ = [36, 52, 62, 92, 165, 340];
 // [id, nama, harga, keterangan, akibat, pengaruh, sekali saja]
 const BELANJA = [
  ['makan', 'Traktir satu ruangan', 4, 'Soto dan es jeruk untuk semua', 'Pelayan menghitung mangkuknya dua kali.', {t: 6, h: 2, s: -4}, 0],

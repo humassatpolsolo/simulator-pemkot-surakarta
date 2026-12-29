@@ -261,7 +261,7 @@ const TOPIK = [
 // Pos RAPBD permainan. min/maks hanya batas penggeser.
 const POS = [['didik','Pendidikan',24],['sehat','Kesehatan',16],['infra','Infrastruktur, transportasi & lingkungan',24],['sosial','Sosial & permukiman',10],['ekonomi','Ekonomi, budaya & wisata',9],['tertib','Ketertiban & bencana',6],['umum','Pemerintahan umum',11]];
 // Fraksi dan partai seluruhnya fiktif (sama dengan Simulator Satpol PP).
-const FRAKSI = [{id:'ppe', n:'Fraksi Padi Emas', k:14, c:'#d9a400', mau:['ekonomi','sosial']},{id:'pob', n:'Fraksi Ombak Biru', k:11, c:'#1d5fbf', mau:['infra','tertib']},{id:'ppj', n:'Fraksi Pelangi Jaya', k:8, c:'#7a2ad3', mau:['didik','sosial']},{id:'pbh', n:'Fraksi Bambu Hijau', k:7, c:'#2a8a3a', mau:['infra','sehat']},{id:'pmp', n:'Fraksi Mentari Pagi', k:5, c:'#e2601a', mau:['didik','ekonomi']}];
+const FRAKSI = [{id:'ppe', n:'Fraksi Padi Emas', k:14, c:'#d9a400', mau:['ekonomi','sosial']},{id:'pob', n:'Fraksi Ombak Biru', k:11, c:'#1d5fbf', mau:['infra','tertib']},{id:'ppj', n:'Fraksi Lentera Jaya', k:8, c:'#7a2ad3', mau:['didik','sosial']},{id:'pbh', n:'Fraksi Bambu Hijau', k:7, c:'#2a8a3a', mau:['infra','sehat']},{id:'pmp', n:'Fraksi Mentari Pagi', k:5, c:'#e2601a', mau:['didik','ekonomi']}];
 
 // Undangan untuk Wali Kota: [acara, tingkat ideal wk/wakil/opd, bidang, bobot]
 const UNDANGAN = [
