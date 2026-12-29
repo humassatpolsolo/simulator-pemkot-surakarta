@@ -9,7 +9,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--kn);outline-offset:2px;box-shadow:0 0 0 5px var(--hj)}#isi:focus{outline:0;box-shadow:none}
 .btn{min-height:44px;padding:9px 16px;border:0;border-radius:8px;background:var(--hj3);color:var(--hj);font-weight:650;text-align:center}
 @media(hover:hover){.btn:hover{background:#d2e4d6}}.btn.u{background:var(--hj);color:#fff}@media(hover:hover){.btn.u:hover{background:var(--hj2)}}.btn.k{background:var(--kn);color:#2b2200}@media(hover:hover){.btn.k:hover{background:#ffd351}}.btn.m{background:#fbe6e6;color:#961620}
-.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn:disabled,.btn[aria-disabled=true]{opacity:.45;cursor:not-allowed}
 .brs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.ant{justify-content:space-between}.kcl{font-size:14px;color:var(--redup)}.tb{font-weight:700}
 main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 484px;min-height:0}
 #peta{position:relative;overflow:hidden;min-height:0}#peta canvas{display:block;touch-action:none}
@@ -56,7 +56,7 @@ dialog{border:0;border-radius:14px;padding:0;width:min(720px,calc(100vw - 20px))
 .tutup{display:grid;place-items:center;padding:0;align-self:flex-start;width:44px;height:44px;border:0;border-radius:8px;background:#fff;font-size:22px;line-height:1;flex:none}
 .db{padding:16px 18px 18px;display:grid;gap:14px}.db h3{font-size:18px}
 .ucap{font-size:18px;line-height:1.45}
-.plh{display:grid;gap:8px}.plh button{min-height:48px;text-align:left;padding:11px 14px;border:2px solid var(--garis);border-radius:10px;background:#fff;line-height:1.35}@media(hover:hover){.plh button:hover{border-color:var(--hj2)}}.plh button[aria-pressed=true]{border-color:var(--hj);background:var(--hj3);font-weight:650}.plh button.bnr{border-color:#1c8a4f;background:#dff3e5}.plh button.slh{border-color:var(--mr);background:#fbe6e6}.plh button:disabled{opacity:1;cursor:default}.plh button.crt{text-decoration:line-through;opacity:.5}
+.plh{display:grid;gap:8px}.plh button{min-height:48px;text-align:left;padding:11px 14px;border:2px solid var(--garis);border-radius:10px;background:#fff;line-height:1.35}@media(hover:hover){.plh button:hover{border-color:var(--hj2)}}.plh button[aria-pressed=true]{border-color:var(--hj);background:var(--hj3);font-weight:650}.plh button.bnr{border-color:#1c8a4f;background:#dff3e5}.plh button.slh{border-color:var(--mr);background:#fbe6e6}.plh button:disabled,.plh button[aria-disabled=true]{opacity:1;cursor:default}.plh button.crt{text-decoration:line-through;opacity:.5}
 .chp{display:flex;flex-wrap:wrap;gap:7px}.chp button{min-height:44px;padding:6px 13px;border:2px solid var(--garis);border-radius:22px;background:#fff;font-size:15px}.chp button[aria-pressed=true]{background:var(--hj);border-color:var(--hj);color:#fff}
 .bnt{display:flex;gap:6px}.bnt svg{width:44px;height:44px}
 .lapor{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.lapor div{background:var(--dasar);border-radius:10px;padding:10px 12px;font-size:14px;color:var(--redup)}.lapor b{display:block;font-size:26px;line-height:1.1;color:var(--tinta);font-stretch:85%}
@@ -71,7 +71,7 @@ button.itm.mrh{border:2px solid var(--mr);background:#fff4f4}.surat.mrh{border-c
 #kabar{position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);opacity:0;transition:.25s;background:var(--tinta);color:#fff;border-radius:10px;padding:11px 18px;max-width:min(480px,92vw);pointer-events:none;z-index:9}#kabar.on{opacity:1;transform:translate(-50%,0)}
 /* kartu masalah, kantor, dan berkas */
 .itm.ks{grid-template-columns:48px minmax(0,1fr);column-gap:12px}.itm.ks>*{grid-column:2}.itm.ks .kt{grid-column:1;grid-row:1/4;width:48px;height:48px;border-radius:10px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 20%,#fff);color:color-mix(in srgb,var(--c) 72%,#000)}
-.itm:disabled{opacity:.6;cursor:default}.dua{grid-template-columns:repeat(2,minmax(0,1fr))}.tiga{grid-template-columns:repeat(3,minmax(0,1fr))}.itm[aria-pressed=true]{background:#fff1c2;border-color:#d9a400;box-shadow:inset 0 0 0 1px #d9a400}
+.itm:disabled,.itm[aria-disabled=true]{opacity:.6;cursor:default}.dua{grid-template-columns:repeat(2,minmax(0,1fr))}.tiga{grid-template-columns:repeat(3,minmax(0,1fr))}.itm[aria-pressed=true]{background:#fff1c2;border-color:#d9a400;box-shadow:inset 0 0 0 1px #d9a400}
 .bagan{display:grid;margin-top:12px}.org{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;background:#fff;border:1px solid var(--garis);border-radius:10px;padding:8px 12px}.org svg{width:56px;height:56px;border-radius:8px;background:var(--hj3)}.org b,.org small{display:block;line-height:1.3}.org small{font-size:14px;color:var(--redup)}.org+.org{margin:16px 0 0 28px;position:relative}.org+.org::before{content:"";position:absolute;left:-16px;top:-16px;width:14px;height:52px;border:solid var(--hj2);border-width:0 0 3px 3px;border-radius:0 0 0 8px}.org.aku2{background:var(--hj);color:#fff}.org.aku2 small{color:#d6e8dd}
 .itm.ats{align-items:start}.ats .brs{margin-top:6px}.ats .br{grid-template-columns:92px minmax(0,1fr) 30px;font-size:14px}
 .bkt{margin-top:8px;background:#fff;border:1px solid var(--garis);border-radius:10px;padding:4px 14px}.bkt>div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--garis);font-size:15px}.bkt>div:last-child{border:0}.bkt small{display:block}
@@ -147,8 +147,8 @@ button.itm.mrh{border:2px solid var(--mr);background:#fff4f4}.surat.mrh{border-c
 /* bilah menu berwarna */
 #tab button .ik{color:var(--c);transition:transform .15s}@media(hover:hover){#tab button:hover .ik{transform:translateY(-2px)}}#tab button[aria-current=true]{background:var(--c,var(--hj));box-shadow:0 3px 0 color-mix(in srgb,var(--c,#0d4b3c) 70%,#000)}#tab button[aria-current=true] .ik{color:#fff}
 /* tombol dan kartu lebih hidup */
-.btn{transition:transform .1s,box-shadow .1s}.btn.u{box-shadow:0 3px 0 color-mix(in srgb,var(--hj) 60%,#000)}.btn.k{box-shadow:0 3px 0 #b98500}.btn:active:not(:disabled){transform:translateY(2px);box-shadow:none}
-.itm{box-shadow:0 1px 2px #0000000d}button.itm{transition:transform .14s,box-shadow .14s,border-color .14s}@media(hover:hover){button.itm:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 5px 14px #0000001f}}
+.btn{transition:transform .1s,box-shadow .1s}.btn.u{box-shadow:0 3px 0 color-mix(in srgb,var(--hj) 60%,#000)}.btn.k{box-shadow:0 3px 0 #b98500}.btn:active:not([aria-disabled=true]){transform:translateY(2px);box-shadow:none}
+.itm{box-shadow:0 1px 2px #0000000d}button.itm{transition:transform .14s,box-shadow .14s,border-color .14s}@media(hover:hover){button.itm:hover:not([aria-disabled=true]){transform:translateY(-2px);box-shadow:0 5px 14px #0000001f}}
 .itm.ks{border-left:5px solid var(--c)}.itm.ks .kt{background:var(--c);color:#fff;border-radius:12px}
 .jh{display:flex;align-items:center;gap:9px}.jh .ik{box-sizing:content-box;padding:6px;border-radius:9px;background:var(--c);color:#fff;flex:none}
 #isi h2{font-size:28px}#isi>*{animation:msk .28s both}#isi>:nth-child(2){animation-delay:.03s}#isi>:nth-child(3){animation-delay:.06s}#isi>:nth-child(n+4){animation-delay:.09s}@keyframes msk{from{opacity:0;transform:translateY(8px)}}
@@ -221,3 +221,6 @@ button.itm[aria-pressed=true],button.itm[aria-pressed=true]:hover{background:#ff
 .klr{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:7px;margin-top:8px}.klr button{display:flex;gap:9px;align-items:center;min-height:52px;padding:5px 8px;text-align:left;background:#fff;border:1px solid var(--garis);border-radius:10px;font-size:14px;line-height:1.2}.klr b{flex:none;width:38px;height:38px;display:grid;place-items:center;border-radius:9px;background:var(--w);color:#13231d;font-size:16px}.klr small{display:block;color:var(--redup);font-size:12.5px;margin-top:2px}.klr span{min-width:0;overflow-wrap:anywhere}
 .plh.dua2k{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));display:grid;gap:8px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.plh button[aria-disabled=true]:not(.bnr,.slh,.crt,[aria-pressed=true]){background:#eceeec;border-style:dashed;color:#5b6663}.itm[aria-disabled=true]{background:#eceeec;border-style:dashed}
+#kabar[popover]{display:block;top:auto;right:auto;margin:0;border:0;overflow:visible;inset-inline-start:50%}#kabar[popover]:not(:popover-open){visibility:hidden}#tutor:not([hidden])~#kabar[popover]{top:10px;bottom:auto}
