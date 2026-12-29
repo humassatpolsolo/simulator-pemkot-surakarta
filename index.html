@@ -4,7 +4,7 @@
 <meta name="claude:search" content="Game simulasi pemerintahan Kota Surakarta di peta 3D dengan Balaikota dan 54 kelurahan. Pemain menjadi staf, kepala seksi kelurahan, lurah, camat, kepala dinas, Sekda, atau Wali Kota, lalu bisa berkarir ke provinsi dan kementerian. Tangani aduan warga, ajukan angka kredit, bagi tugas bawahan, sidak, rapat, rembuk warga, demo, mutasi, dan APBD bersama DPRD. Bisa memakai foto profil sendiri. Ada musik latar dan efek suara. Sejenis city management dan career simulator.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
-<link rel="stylesheet" href="gaya.css">
+<script>window.VER = '20261229-2235'; window.VQ = /github\.io$|^localhost$/.test(location.hostname) ? '?v=' + VER : ''; document.write(`<link rel="stylesheet" href="gaya.css${VQ}">`);</script>
 <script type="importmap">{"imports":{"three":"./lib/three.module.js"}}</script>
 </head><body>
 <header id="hud" hidden></header>
@@ -21,25 +21,8 @@
 <dialog id="plg" aria-label="Waktunya pulang"></dialog>
 <div id="tutor" hidden></div>
 <div id="kabar" role="status"></div>
-<script src="suara.js"></script>
-<script src="gambar.js"></script>
-<script src="data.js"></script>
-<script src="kelurahan.js"></script>
-<script src="warga.js"></script>
-<script src="tambahan.js"></script>
-<script src="misi.js"></script>
-<script src="jabatan.js"></script>
-<script src="meja.js"></script>
-<script src="struktur.js"></script>
-<script src="hidup.js"></script>
-<script src="berkas.js"></script>
-<script src="lanjutan.js"></script>
-<script src="daerah.js"></script>
-<script src="wilayah.js"></script>
-<script src="ukom.js"></script>
-<script src="gaji.js"></script>
-<script src="anggaran.js"></script>
-<script src="politik.js"></script>
-<script src="petav.js"></script>
-<script type="module" src="game.js"></script>
+<script>
+// Setiap pembaruan mengganti VER di sini dan VERSI di game.js, supaya peramban tidak mencampur berkas lama dan baru.
+document.write('suara gambar data kelurahan warga tambahan misi jabatan meja struktur hidup berkas lanjutan daerah wilayah ukom gaji anggaran politik petav'.split(' ').map(f => `<script src="${f}.js${VQ}"><\/script>`).join('') + `<script type="module" src="game.js${VQ}"><\/script>`);
+</script>
 </body></html>

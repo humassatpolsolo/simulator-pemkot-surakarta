@@ -1,5 +1,8 @@
 // Simulator Pemkot Surakarta: aturan main dan tampilan. Data ada di data.js, daerah.js (pendapatan dan kemampuan khas), wilayah.js (kelurahan, pasar, ajakan), gaji.js (gaji, TPP, dan tukin beserta sumbernya), ukom.js (soal uji kompetensi), anggaran.js (PA, KPA, dan pengadaan), politik.js (gerbong, suap, SKP, kampanye, DPRD), kelurahan.js, warga.js, tambahan.js, misi.js, jabatan.js (susunan jabatan), meja.js (persetujuan, surat, uang), lanjutan.js dan petav.js (provinsi dan kementerian), gambar di gambar.js, peta di kota3d.js.
 const $ = s => document.querySelector(s);
+const VERSI = '20261229-2235'; // harus sama dengan VER di index.html
+// Bila peramban masih memakai index.html lama, ambil yang baru sekali lalu muat ulang. Simpanan permainan tidak tersentuh.
+if (window.VER !== VERSI) { let ulang = 0; try { ulang = sessionStorage.getItem('simpemkot-muat') !== VERSI; sessionStorage.setItem('simpemkot-muat', VERSI); } catch {} if (ulang) { try { await fetch(location.pathname, {cache: 'reload'}); } catch {} location.reload(); await new Promise(() => {}); } }
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const ri = (a, b) => a + Math.floor(Math.random() * (b - a + 1)), pilih = a => a[ri(0, a.length - 1)];
 const batas = (x, a = 0, b = 100) => Math.max(a, Math.min(b, x)), bulat = x => Math.round(x * 10) / 10, acak = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = ri(0, i); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -171,6 +174,7 @@ function apbdPekan(L) {
 }
 
 /* ---------- tampilan utama ---------- */
+let galatK = 0; addEventListener('error', e => { if (e.message && Date.now() - galatK > 20000) { galatK = Date.now(); kabar('Ada yang tersendat. Muat ulang halaman, permainan Anda tetap tersimpan.'); } });
 let kt; function kabar(t) { SUARA.bunyi('kabar'); const k = $('#kabar'); k.textContent = t; k.classList.add('on'); clearTimeout(kt); kt = setTimeout(() => k.classList.remove('on'), 3200); }
 const bar = (n, v, c) => `<div class="br"><span>${esc(n)}</span><span><i style="width:${batas(v)}%;${c ? '--c:' + c : ''}"></i></span><b>${Math.round(v)}</b></div>`;
 const bintang = n => `<svg viewBox="0 0 96 30" width="${96}" role="img" aria-label="${n} dari 3 bintang">${[0, 1, 2].map(i => `<path transform="translate(${i * 32 + 16} 15)" d="M0-13l3.8 8.4 9.2 1-6.8 6.2 1.9 9L0 7l-8.1 4.6 1.9-9L-13-3.6l9.2-1z" fill="${i < n ? '#f4c22b' : '#d5ded8'}"/>`).join('')}</svg>`;
