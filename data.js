@@ -4,7 +4,6 @@
 const OPD = [
  {id:'setda', n:'Sekretariat Daerah', s:'Setda', g:'Sekretariat', b:['Asisten Pemerintahan dan Kesejahteraan Rakyat','Asisten Perekonomian dan Pembangunan','Asisten Administrasi Umum']},
  {id:'setwan', n:'Sekretariat DPRD', s:'Setwan', g:'Sekretariat', b:['Bagian Persidangan dan Perundang-undangan','Bagian Fasilitasi Penganggaran dan Pengawasan','Bagian Umum dan Keuangan']},
- {id:'prokompim', n:'Bagian Protokol, Komunikasi dan Administrasi Pimpinan', s:'Bag. Prokompim', g:'Sekretariat', b:['Subbagian Protokol dan Rumah Tangga','Kelompok Jabatan Fungsional']},
  {id:'inspektorat', n:'Inspektorat', s:'Inspektorat', g:'Pengawas', b:['Inspektur Pembantu I','Inspektur Pembantu II','Inspektur Pembantu III','Inspektur Pembantu IV','Inspektur Pembantu Khusus']},
  {id:'disdik', n:'Dinas Pendidikan', s:'Disdik', g:'Dinas', b:['Bidang Pendidikan Dasar Sekolah Dasar','Bidang Pendidikan Dasar Sekolah Menengah Pertama','Bidang Pendidikan Anak Usia Dini dan Pendidikan Nonformal','Bidang Pengembangan Pendidikan']},
  {id:'dinkes', n:'Dinas Kesehatan', s:'Dinkes', g:'Dinas', b:['Bidang Kesehatan Masyarakat','Bidang Pencegahan dan Pengendalian Penyakit','Bidang Pelayanan Kesehatan','Bidang Sumber Daya Kesehatan']},
@@ -136,7 +135,7 @@ const KASUS = [
   a:[['Kumpulkan bukti, periksa izin, tindak bersama kepolisian',2,'Bukti kuat membuat penindakan tidak mudah digugat.'],['Minta pemilik tutup lebih awal',1,'Suasana lebih tenang, pelanggaran izinnya tetap ada.'],['Terima uang koordinasi agar warung tidak ribut',0,'Itu suap dan pelanggaran disiplin berat.']]},
  {id:'bising', k:'tertib', t:'Kafe bising sampai dini hari', o:'satpol', p:['dpmptsp','kec'], d:'Perda 5/2025 Pasal 30 ayat (1)', w:['Manahan','Sriwedari','Jebres','Punggawan'], s:1, h:1, q:'Pasien rumah sakit di sebelah tidak bisa tidur.',
   a:[['Ukur kebisingan, sepakati batas jam, dan beri teguran',2,'Ada ukuran objektif dan kesepakatan yang bisa diawasi.'],['Minta volume dikecilkan malam itu',1,'Tenang sesaat, besok bisa terulang.'],['Minta pasien pindah kamar',0,'Beban dipindahkan ke pihak yang dirugikan.']]},
- {id:'demo', k:'tertib', t:'Unjuk rasa di depan Balaikota', o:'kesbangpol', p:['satpol','dishub','prokompim'], d:'UU 9/1998 tentang Kemerdekaan Menyampaikan Pendapat', w:['Kampung Baru'], s:2, h:1, q:'Tiga ratus orang ingin bertemu pimpinan kota.',
+ {id:'demo', k:'tertib', t:'Unjuk rasa di depan Balaikota', o:'kesbangpol', p:['satpol','dishub','setda'], d:'UU 9/1998 tentang Kemerdekaan Menyampaikan Pendapat', w:['Kampung Baru'], s:2, h:1, q:'Tiga ratus orang ingin bertemu pimpinan kota.',
   a:[['Terima perwakilan, amankan lokasi, catat tenggat jawaban',2,'Hak berpendapat dijamin dan aspirasi punya tindak lanjut.'],['Amankan lokasi dan minta surat tuntutan saja',1,'Tertib, tetapi massa merasa belum didengar.'],['Bubarkan karena mengganggu tamu',0,'Menyampaikan pendapat adalah hak warga.']]},
  {id:'ormas', k:'tertib', t:'Gesekan dua kelompok warga', o:'kesbangpol', p:['satpol','kec'], d:'UU 7/2012 tentang Penanganan Konflik Sosial', w:['Semanggi','Gilingan','Pasar Kliwon','Kadipiro'], s:3, h:1, q:'Beredar ajakan berkumpul membawa kayu malam ini.',
   a:[['Temui tokoh kedua pihak dan siagakan aparat secara tertutup',2,'Meredakan emosi tanpa memancing kerumunan.'],['Pasang pasukan penuh di lokasi',1,'Mencegah bentrok malam ini, akarnya belum tersentuh.'],['Sebarkan pesan ajakan itu agar warga waspada',0,'Menyebarkan provokasi memperbesar kepanikan.']]},
@@ -152,7 +151,7 @@ const KASUS = [
   a:[['Terbitkan identitas digital dan jadwalkan cetak cepat',2,'Kebutuhan mendesak terpenuhi hari itu.'],['Beri surat keterangan dan minta menunggu',1,'Bisa dipakai, tetapi warga harus datang lagi.'],['Tawarkan jalur cepat berbayar',0,'Dokumen kependudukan tidak dipungut biaya.']]},
  {id:'lansiaktp', k:'layanan', t:'Difabel sulit merekam KTP', o:'dukcapil', p:['dinsos','kec'], d:'UU 24/2013; UU 8/2016', w:[], s:1, h:2, q:'Keluarga tidak mampu membawa anaknya yang berkursi roda ke kantor.',
   a:[['Datangi rumahnya dengan alat perekaman keliling',2,'Layanan mendekat kepada warga yang membutuhkan.'],['Sediakan kursi roda di kantor',1,'Membantu di kantor, perjalanannya masih sulit.'],['Minta diwakilkan tanpa perekaman',0,'Data biometrik tidak bisa diwakilkan.']]},
- {id:'hoaks', k:'layanan', t:'Kabar bohong soal bansos', o:'diskominfo', p:['dinsos','prokompim'], d:'UU 14/2008 tentang Keterbukaan Informasi Publik', w:[], s:2, h:1, q:'Tautan palsu pendaftaran bansos mencuri data warga.',
+ {id:'hoaks', k:'layanan', t:'Kabar bohong soal bansos', o:'diskominfo', p:['dinsos','setda'], d:'UU 14/2008 tentang Keterbukaan Informasi Publik', w:[], s:2, h:1, q:'Tautan palsu pendaftaran bansos mencuri data warga.',
   a:[['Verifikasi, umumkan klarifikasi, laporkan tautan, buka hotline',2,'Penyebaran berhenti dan korban punya tempat bertanya.'],['Unggah gambar bertuliskan HOAKS',1,'Cepat, tetapi warga belum tahu informasi yang benar.'],['Diamkan supaya tidak makin ramai',0,'Korban bertambah selama tidak ada penjelasan.']]},
  {id:'aplikasi', k:'layanan', t:'Aplikasi aduan sering galat', o:'diskominfo', p:['bappeda'], d:'Perpres 95/2018 tentang SPBE', w:['Kampung Baru'], s:1, h:2, q:'Seratus aduan tersangkut dan tidak masuk ke dinas.',
   a:[['Pulihkan data, perbaiki penyebab, kabari para pelapor',2,'Tidak ada aduan yang hilang tanpa kabar.'],['Nyalakan ulang server setiap pagi',1,'Bertahan sebentar, penyebabnya belum ditemukan.'],['Hapus aduan lama agar sistem ringan',0,'Suara warga ikut terhapus.']]},
@@ -160,7 +159,7 @@ const KASUS = [
   a:[['Selamatkan, keringkan sesuai standar, lalu alihmediakan',2,'Bukti aset kota terselamatkan untuk jangka panjang.'],['Jemur semua berkas di halaman',1,'Berniat baik, tetapi panas langsung merusak kertas.'],['Buang berkas yang sudah tidak terbaca',0,'Pemusnahan arsip punya prosedur yang wajib diikuti.']]},
  {id:'cagar', k:'budaya', t:'Bangunan cagar budaya akan dibongkar', o:'disbudpar', p:['satpol','dpupr','dpmptsp'], d:'UU 11/2010 tentang Cagar Budaya', w:['Laweyan','Kauman','Baluwarti','Keprabon','Kemlayan'], s:3, h:1, q:'Alat berat sudah datang ke rumah saudagar tahun 1920-an.',
   a:[['Hentikan pekerjaan, kaji statusnya, bahas fungsi baru',2,'Bangunan selamat dan pemilik tetap punya jalan keluar.'],['Foto seluruh bangunan sebelum dibongkar',1,'Dokumentasi berguna, bangunannya tetap hilang.'],['Izinkan karena itu milik pribadi',0,'Kepemilikan pribadi tetap terikat aturan cagar budaya.']]},
- {id:'festival', k:'budaya', t:'Festival besar bentrok jadwal', o:'disbudpar', p:['dishub','satpol','prokompim','dlh'], d:'UU 10/2009 tentang Kepariwisataan', w:['Kampung Baru','Sriwedari','Manahan','Baluwarti'], s:2, h:2, q:'Kirab budaya dan konser jatuh pada malam yang sama.',
+ {id:'festival', k:'budaya', t:'Festival besar bentrok jadwal', o:'disbudpar', p:['dishub','satpol','setda','dlh'], d:'UU 10/2009 tentang Kepariwisataan', w:['Kampung Baru','Sriwedari','Manahan','Baluwarti'], s:2, h:2, q:'Kirab budaya dan konser jatuh pada malam yang sama.',
   a:[['Susun kalender bersama dan pisahkan jam serta rutenya',2,'Dua acara berhasil tanpa melumpuhkan kota.'],['Tambah petugas di kedua lokasi',1,'Bisa berjalan, tetapi semua sumber daya terkuras.'],['Batalkan kirab karena penontonnya lebih sedikit',0,'Tradisi kota dikorbankan tanpa musyawarah.']]},
  {id:'wisata', k:'budaya', t:'Lama tinggal wisatawan pendek', o:'disbudpar', p:['dinkop','dishub'], d:'UU 10/2009 tentang Kepariwisataan', w:['Laweyan','Kauman','Baluwarti','Keprabon'], s:1, h:4, q:'Kebanyakan tamu hanya mampir setengah hari.',
   a:[['Rangkai rute kampung batik, keraton, kuliner, dan pentas malam',2,'Ada alasan kuat untuk menginap.'],['Cetak lebih banyak brosur',1,'Promosi bertambah, pengalamannya masih sama.'],['Naikkan tarif masuk semua tempat',0,'Tamu justru makin singkat berkunjung.']]},
@@ -182,7 +181,7 @@ const KASUS = [
   a:[['Lindungi pelapor, periksa bukti, proses disiplin',2,'Adil bagi pelapor maupun terlapor.'],['Pindahkan petugas ke loket lain',1,'Memutus kesempatan, pelanggarannya belum diproses.'],['Minta petugas mengembalikan uang dan melupakannya',0,'Pengembalian uang tidak menghapus pelanggaran.']]},
  {id:'rapatdprd', k:'layanan', t:'Bahan rapat dewan terlambat', o:'setwan', p:['bappeda','bpkad','setda'], d:'PP 12/2018 tentang Pedoman Tata Tertib DPRD', w:['Jebres'], s:1, h:1, q:'Anggota dewan menerima dokumen setebal 300 halaman satu jam sebelum rapat.',
   a:[['Kirim ringkasan dan jadwalkan ulang bila belum layak dibahas',2,'Dewan bisa mengawasi dengan bahan yang cukup.'],['Bagikan ringkasan satu halaman saat rapat',1,'Lebih baik, tetapi waktu membaca tetap sempit.'],['Lanjutkan rapat dan minta tanda tangan persetujuan',0,'Persetujuan tanpa pembahasan merusak pengawasan.']]},
- {id:'protokol', k:'layanan', t:'Jadwal pimpinan bertabrakan', o:'prokompim', p:['setda','diskominfo'], d:'UU 9/2010 tentang Keprotokolan', w:['Kampung Baru'], s:1, h:1, q:'Wali Kota dijadwalkan di dua tempat pada pukul sembilan.',
+ {id:'protokol', k:'layanan', t:'Jadwal pimpinan bertabrakan', o:'setda', p:['diskominfo'], d:'UU 9/2010 tentang Keprotokolan', w:['Kampung Baru'], s:1, h:1, q:'Wali Kota dijadwalkan di dua tempat pada pukul sembilan.',
   a:[['Pilih yang paling berdampak dan wakilkan yang lain resmi',2,'Kedua undangan dihormati dengan alasan yang jelas.'],['Hadiri keduanya masing-masing sepuluh menit',1,'Hadir, tetapi pembicaraan tidak sempat mendalam.'],['Batalkan keduanya tanpa kabar',0,'Merusak kepercayaan pengundang.']]},
  {id:'hukum', k:'layanan', t:'Rancangan Perwali tumpang tindih', o:'setda', p:['dlh','inspektorat'], d:'UU 12/2011 tentang Pembentukan Peraturan Perundang-undangan', w:['Kampung Baru'], s:2, h:3, q:'Dua rancangan mengatur pemilahan sampah dengan kewajiban yang berbeda.',
   a:[['Harmonisasi bersama, dengar publik, lalu satukan rancangan',2,'Aturannya jelas dan bisa dilaksanakan warga.'],['Dahulukan rancangan yang lebih dulu selesai',1,'Cepat, tetapi pertentangannya masih mungkin tersisa.'],['Terbitkan keduanya sekaligus',0,'Warga bingung mengikuti aturan yang mana.']]},
@@ -205,10 +204,10 @@ const PANGKAT = [['II/a','Pengatur Muda',15],['II/b','Pengatur Muda Tk. I',20],[
 const PREDIKAT = [[85,'Sangat Baik',1.5],[65,'Baik',1],[50,'Butuh Perbaikan',.75],[35,'Kurang',.5],[0,'Sangat Kurang',.25]];
 const JENJANG = [
  {n:'Pelaksana / Ahli Pertama', min:0, sub:'Staf'},
- {n:'Ahli Muda / Kepala Seksi Kelurahan', min:6, sub:'Pejabat fungsional, atau sekretaris dan kepala seksi kelurahan', diklat:0, lulus:3},
- {n:'Pengawas', min:6, sub:'Kepala Subbagian / Lurah', diklat:1, lulus:3},
- {n:'Administrator', min:7, sub:'Kepala Bidang / Sekretaris / Camat', diklat:2, lulus:4},
- {n:'Pimpinan Tinggi Pratama', min:9, sub:'Kepala Dinas / Kepala Badan', diklat:3, lulus:4},
+ {n:'Ahli Muda / Kepala Seksi Kelurahan', min:6, sub:'Pejabat fungsional dan ketua tim kerja, atau kepala seksi kelurahan', diklat:0, lulus:3},
+ {n:'Pengawas', min:6, sub:'Kepala Subbagian / Kepala UPTD / Lurah', diklat:1, lulus:3},
+ {n:'Administrator', min:7, sub:'Kepala Bidang / Kepala Bagian / Camat / Ahli Madya', diklat:2, lulus:4},
+ {n:'Pimpinan Tinggi Pratama', min:9, sub:'Kepala Dinas / Kepala Badan / Asisten / Staf Ahli', diklat:3, lulus:4},
  {n:'Sekretaris Daerah', min:10, sub:'Pimpinan ASN tertinggi di kota', diklat:4, lulus:4}];
 
 const KUIS = [

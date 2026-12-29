@@ -99,8 +99,8 @@ bpbd|Logistik pengungsian|Daftar bantuannya mencantumkan 300 selimut, gudang han
 inspektorat|Laporan hasil pemeriksaan|Temuan utama dihapus dari ringkasan atas permintaan yang diperiksa.|0|Temuan tidak boleh dihilangkan.|“Mereka minta bahasanya diperhalus, lalu halus sekali sampai hilang.”
 inspektorat|Rencana pemeriksaan berbasis risiko|Mendahulukan belanja besar dan unit yang sering diadukan.|1|Prioritas pemeriksaannya masuk akal.|“Ada dua unit yang langsung merapikan arsip begitu mendengar.”
 setwan|Risalah rapat komisi|Pernyataan satu anggota diubah agar terdengar lebih sopan.|0|Risalah harus mencatat yang sebenarnya.|“Aslinya memakai kata yang tidak ada di kamus resmi.”
-prokompim|Sambutan Wali Kota|Datanya sudah dicek ke dinas dan panjangnya tiga menit.|1|Isinya benar dan ringkas.|“Bapak-bapak di belakang pasti berterima kasih.”
-prokompim|Susunan acara peresmian|Ada sembilan sambutan berurutan pada pukul satu siang.|0|Terlalu panjang dan tidak ramah tamu.|“Semua yang diundang minta bicara sebentar saja.”
+setda.b8|Sambutan Wali Kota|Datanya sudah dicek ke dinas dan panjangnya tiga menit.|1|Isinya benar dan ringkas.|“Bapak-bapak di belakang pasti berterima kasih.”
+setda.b8|Susunan acara peresmian|Ada sembilan sambutan berurutan pada pukul satu siang.|0|Terlalu panjang dan tidak ramah tamu.|“Semua yang diundang minta bicara sebentar saja.”
 setda|Rancangan keputusan tim kerja|Tugas, anggota, masa kerja, dan anggarannya jelas.|1|Siap ditetapkan.|“Anggotanya kami batasi sembilan supaya rapatnya selesai.”
 pim|Perjanjian kinerja tahunan|Targetnya terukur, ada angka awal, dan penanggung jawabnya disebut.|1|Capaiannya bisa ditagih.|“Kepala bidang sudah menandatangani semuanya.”
 pim|Perjalanan belajar ke luar daerah|Peserta 28 orang untuk melihat satu loket pelayanan.|0|Jumlah pesertanya tidak sebanding dengan manfaatnya.|“Loketnya kecil, jadi melihatnya bergantian.”
@@ -336,7 +336,7 @@ Balas hari ini dan kirim hasilnya|Ibunya ikut mengucapkan terima kasih.|c4 b1
 Buat halaman pengumuman untuk semua pelamar|Dua ratus ibu berhenti bertanya.|c5 k2
 Balas “masih diproses”|Itu juga jawaban tiga bulan lalu.|c-3
 
-prokompim|Telepon|Tiga panitia berbeda|Semua yakin Wali Kota hadir pukul 09.00|Tempatnya berjauhan dan undangannya sudah dicetak.
+setda.b8|Telepon|Tiga panitia berbeda|Semua yakin Wali Kota hadir pukul 09.00|Tempatnya berjauhan dan undangannya sudah dicetak.
 Pilih satu, wakilkan dua, dan telepon ketiganya|Semua acara berjalan dan tidak ada kursi kosong.|k5 s3 b1
 Rapatkan jadwal agar semua kebagian 15 menit|Rombongan tiba saat acara kedua sudah doa penutup.|k-2 s6
 Tunggu salah satu batal|Tidak ada yang batal.|k-5
