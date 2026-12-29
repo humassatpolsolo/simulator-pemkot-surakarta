@@ -188,4 +188,14 @@ button.itm.mrh{border:2px solid var(--mr);background:#fff4f4}.surat.mrh{border-c
 .surat h2{overflow-wrap:anywhere}
 @media(max-width:380px){.kun span::before,.kun span::after{content:none!important}.brk:has(.stp)>b{padding-right:0;padding-top:34px}#hud .ukr small{overflow:hidden;text-overflow:ellipsis}}
 @media(max-height:520px) and (orientation:landscape){.kun{padding:4px 8px;gap:3px}.kun span{font-size:0;gap:0}.kun b{flex-basis:auto;margin-right:4px;font-size:13px}#pnas>svg{padding:34px 4px 50px}#plg>svg{display:none}}
+/* tutorial */
+#tutor:not([hidden])~#kabar{top:10px;bottom:auto;z-index:9}
+.tny{position:absolute;top:66px;right:12px;z-index:3;width:46px;height:46px;border:2px solid #fff;border-radius:50%;background:var(--kn);color:#2b2200;font-size:24px;font-weight:800;line-height:1;box-shadow:0 2px 8px #0004}.awal .tny{display:none}
+#tutor{position:fixed;inset:0;z-index:8;pointer-events:none}.lub{position:fixed;border-radius:14px;border:3px solid var(--kn);box-shadow:0 0 0 200vmax #0b1f1ab8;transition:left .25s,top .25s,width .25s,height .25s}.lub.tap{animation:lbt .8s infinite alternate}@keyframes lbt{to{border-color:#fff;outline:5px solid var(--kn)}}
+.bln{position:fixed;width:min(360px,calc(100vw - 20px));background:#fff;border-radius:14px;padding:14px 16px 16px;pointer-events:auto;box-shadow:0 10px 30px #0006;border-top:6px solid var(--kn)}.bln small{color:var(--redup);font-weight:650;font-size:13px}.bln h3{font-size:21px;margin:2px 0 6px}.bln .brs{margin-top:12px}
+.ptj{display:flex;gap:10px;align-items:flex-start;background:#fff1c2;border:2px solid #d9a400;border-radius:12px;padding:10px 12px;font-size:15px;line-height:1.4;font-weight:600;color:#3a2c00}.ptj .ik{flex:none;color:#8a6200}.ptj span{flex:1}.db>.ptj{position:sticky;top:8px;z-index:4;box-shadow:0 6px 14px #0002}.tps{margin-bottom:12px;align-items:center;font-weight:500}.tps .btn{flex:none;background:#fff}
+.srt2{outline:3px solid var(--kn);outline-offset:4px;border-radius:12px}
+.pdn details{border-bottom:1px solid var(--garis)}.pdn summary{cursor:pointer;min-height:46px;padding:11px 0;font-weight:700;line-height:1.35}.pdn p{padding:0 0 14px}
+@media(max-width:420px){.tps{flex-wrap:wrap}.tps span{flex-basis:calc(100% - 40px)}}
+@media(max-height:520px) and (orientation:landscape){.tny{top:62px;width:40px;height:40px}.bln{padding:9px 14px 11px}.bln h3{font-size:18px}.bln p{font-size:14px;line-height:1.35}.bln .brs{margin-top:7px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
